@@ -1,0 +1,15 @@
+# 환경 변수 / 비밀 정보
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials.json
+service_account*.json
+secrets.*
+
+# 파이썬 / 배포 파일
+__pycache__/
+*.pyc
+*.zip
